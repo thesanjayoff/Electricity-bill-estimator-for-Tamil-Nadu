@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+.claude/
+.gemini/
+*.log
+.DS_Store
+Thumbs.db

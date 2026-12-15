@@ -1,0 +1,64 @@
+{
+  "app": {
+    "tagline": "Unofficial Tamil Nadu Electricity Bill Estimator",
+    "unofficialNotice": "Unofficial estimate only. Your official TNPDCL bill always prevails. Not affiliated with or endorsed by TNPDCL or TNERC. Not financial, tax, or legal advice.",
+    "skipToContent": "Skip to main content",
+    "offlineReady": "Offline-first · Encrypted on device · Zero telemetry"
+  },
+  "nav": {
+    "estimate": "Estimate",
+    "readings": "Readings",
+    "history": "Bills & Charts",
+    "appliances": "Appliances & Solar",
+    "tools": "Sub-meter & Updates",
+    "privacy": "Privacy & Lock"
+  },
+  "tariff": {
+    "verifiedBanner": "Tariff data last verified on {{date}}, based on {{order}}",
+    "staleWarning": "Tariff data verification is {{days}} days old (limit: {{limit}} days). Check for a newer TNERC / GoTN order.",
+    "reviewNotice": "Tariff rules updated ({{order}}). Review your estimates for affected cycles.",
+    "category": "Tariff Category",
+    "connectedLoad": "Connected Load (kW)",
+    "units": "Units (kWh)",
+    "cycleDays": "Billing Cycle Days",
+    "payableTotal": "Estimated Consumer Payable",
+    "underlyingTotal": "Regulator Approved Cost (Pre-Subsidy)",
+    "subsidyAbsorbed": "Government Subsidy Absorbed",
+    "fixedCharges": "Fixed Charges",
+    "otherCharges": "Other Charges",
+    "freeUnits": "Free Units Applied",
+    "howCalculated": "How this is calculated",
+    "slabBreakdown": "Step-by-Step Slab Breakdown",
+    "whatIfVersion": "Compare with another tariff version",
+    "conflictNote": "Order / Source Note"
+  },
+  "threshold": {
+    "title": "Threshold & Cliff Analysis",
+    "unitsRemaining": "{{units}} units left before {{limit}}-unit threshold",
+    "safeDailyPace": "Keep daily use under {{pace}} kWh/day to stay below {{limit}} units",
+    "cliffJump": "Crossing {{limit}} units adds ₹{{impact}} immediately (free units drop from {{fromFree}} to {{toFree}})",
+    "calmWarning": "At your current pace ({{pace}} kWh/day), there is a {{prob}}% chance of crossing {{limit}} units, which would add ~₹{{impact}}. Cutting {{cut}} kWh/day keeps you under."
+  },
+  "readings": {
+    "title": "Log Meter Reading",
+    "valueLabel": "Meter Reading (kWh)",
+    "dateLabel": "Date & Time",
+    "voiceBtn": "Tamil / English Voice Entry",
+    "photoBtn": "Scan Meter Photo",
+    "confirmTitle": "Confirm Meter Reading",
+    "save": "Save Reading",
+    "rollover": "Meter rollover / replacement",
+    "plausibilityWarning": "Check this reading"
+  },
+  "common": {
+    "language": "தமிழ்",
+    "highContrast": "High Contrast",
+    "largeText": "Large Text",
+    "exportAll": "Export Encrypted Backup",
+    "deleteAll": "Delete All Local Data",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "demoBadge": "Demo Household Active"
+  }
+}
