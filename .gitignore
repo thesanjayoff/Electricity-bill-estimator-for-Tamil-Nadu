@@ -6,5 +6,6 @@ coverage/
 .claude/
 .gemini/
 *.log
+*.tsbuildinfo
 .DS_Store
 Thumbs.db
