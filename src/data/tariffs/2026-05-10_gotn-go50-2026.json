@@ -1,0 +1,168 @@
+{
+  "id": "gotn-go50-2026",
+  "versionLabel": "May 2026 (G.O. Ms No. 50 — 200 Free Units <=500)",
+  "orderNumber": "GoTN G.O. (Ms) No. 50 / TNERC TO 6 of 2025",
+  "orderDate": "2026-05-10",
+  "effectiveFrom": "2026-05-10",
+  "effectiveTo": "2026-06-30",
+  "sourceUrl": "https://www.tnpdcl.org/",
+  "retrievalDate": "2026-12-15",
+  "verificationStatus": "verified",
+  "conflictNotes": "G.O. (Ms) No. 50 expanded free electricity from 100 to 200 units bi-monthly ONLY for households consuming <= 500 units. Households > 500 units revert to 100 free units, creating a sharp ₹478 cliff between 500 and 501 units.",
+  "changelogSummary": "Free units doubled from 100 to 200 bi-monthly for LT-IA households consuming <= 500 units. Households > 500 units remain at 100 free units.",
+  "tamilChangelogSummary": "அரசாணை எண் 50: 500 யூனிட் வரை பயன்படுத்தும் வீடுகளுக்கு இலவச மின்சாரம் 100-லிருந்து 200 யூனிட்டாக உயர்த்தப்பட்டது. 500-க்கு மேல் 100 யூனிட் மட்டுமே இலவசம்.",
+  "categories": {
+    "LT-IA": {
+      "code": "LT-IA",
+      "name": "Domestic (LT-IA)",
+      "tamilName": "வீட்டு மின் இணைப்பு (LT-IA)",
+      "description": "Residential households with 200-unit free slab up to 500 units",
+      "tamilDescription": "500 யூனிட் வரை 200 இலவச யூனிட் சலுகையுடன் வீட்டு இணைப்பு",
+      "billingCycleDays": 60,
+      "rounding": "nearest_rupee",
+      "prorateThresholdsWithDays": true,
+      "fixedChargeBands": [
+        { "minKw": 0, "maxKw": null, "ratePerKwBiMonthly": 0, "flatBiMonthly": 0 }
+      ],
+      "otherCharges": [],
+      "notes": [
+        "<= 500 units: 0-200 free, 201-400 @ ₹4.70, 401-500 @ ₹6.30.",
+        "> 500 units: 0-100 free, 101-400 @ ₹4.70, 401-500 @ ₹6.30, 501-600 @ ₹8.40, 601-800 @ ₹9.45, 801-1000 @ ₹10.50, >1000 @ ₹11.55."
+      ],
+      "schedules": [
+        {
+          "maxUnitsInclusive": 500,
+          "label": "Up to 500 units (200 free units)",
+          "tamilLabel": "500 யூனிட்கள் வரை (200 இலவச யூனிட்கள்)",
+          "freeUnits": 200,
+          "approvedSlabs": [
+            { "fromUnit": 1, "toUnit": 400, "ratePerUnit": 4.95, "clauseRef": "TO 6/2025" },
+            { "fromUnit": 401, "toUnit": 500, "ratePerUnit": 6.65, "clauseRef": "TO 6/2025" }
+          ],
+          "consumerSlabs": [
+            { "fromUnit": 1, "toUnit": 200, "ratePerUnit": 0, "clauseRef": "G.O. (Ms) No. 50" },
+            { "fromUnit": 201, "toUnit": 400, "ratePerUnit": 4.70, "clauseRef": "TNPDCL LT-IA" },
+            { "fromUnit": 401, "toUnit": 500, "ratePerUnit": 6.30, "clauseRef": "TNPDCL LT-IA" }
+          ]
+        },
+        {
+          "maxUnitsInclusive": null,
+          "minUnitsExclusive": 500,
+          "label": "Above 500 units (100 free units)",
+          "tamilLabel": "500 யூனிட்டுக்கு மேல் (100 இலவச யூனிட்கள்)",
+          "freeUnits": 100,
+          "approvedSlabs": [
+            { "fromUnit": 1, "toUnit": 400, "ratePerUnit": 4.95, "clauseRef": "TO 6/2025" },
+            { "fromUnit": 401, "toUnit": 500, "ratePerUnit": 6.65, "clauseRef": "TO 6/2025" },
+            { "fromUnit": 501, "toUnit": 600, "ratePerUnit": 8.80, "clauseRef": "TO 6/2025" },
+            { "fromUnit": 601, "toUnit": 800, "ratePerUnit": 9.95, "clauseRef": "TO 6/2025" },
+            { "fromUnit": 801, "toUnit": 1000, "ratePerUnit": 11.05, "clauseRef": "TO 6/2025" },
+            { "fromUnit": 1001, "toUnit": null, "ratePerUnit": 12.15, "clauseRef": "TO 6/2025" }
+          ],
+          "consumerSlabs": [
+            { "fromUnit": 1, "toUnit": 100, "ratePerUnit": 0, "clauseRef": "GoTN Subsidy" },
+            { "fromUnit": 101, "toUnit": 400, "ratePerUnit": 4.70, "clauseRef": "TNPDCL LT-IA" },
+            { "fromUnit": 401, "toUnit": 500, "ratePerUnit": 6.30, "clauseRef": "TNPDCL LT-IA" },
+            { "fromUnit": 501, "toUnit": 600, "ratePerUnit": 8.40, "clauseRef": "TNPDCL LT-IA" },
+            { "fromUnit": 601, "toUnit": 800, "ratePerUnit": 9.45, "clauseRef": "TNPDCL LT-IA" },
+            { "fromUnit": 801, "toUnit": 1000, "ratePerUnit": 10.50, "clauseRef": "TNPDCL LT-IA" },
+            { "fromUnit": 1001, "toUnit": null, "ratePerUnit": 11.55, "clauseRef": "TNPDCL LT-IA" }
+          ]
+        }
+      ]
+    },
+    "LT-V": {
+      "code": "LT-V",
+      "name": "Commercial (LT-V)",
+      "tamilName": "வணிக மின் இணைப்பு (LT-V)",
+      "description": "Shops and commercial establishments",
+      "tamilDescription": "கடைகள் மற்றும் வணிக நிறுவனங்கள்",
+      "billingCycleDays": 60,
+      "rounding": "nearest_rupee",
+      "prorateThresholdsWithDays": true,
+      "fixedChargeBands": [
+        { "minKw": 0, "maxKw": null, "ratePerKwBiMonthly": 220 }
+      ],
+      "otherCharges": [],
+      "notes": [],
+      "schedules": [
+        {
+          "maxUnitsInclusive": null,
+          "label": "General Commercial (bi-monthly)",
+          "tamilLabel": "பொது வணிகம்",
+          "freeUnits": 0,
+          "approvedSlabs": [
+            { "fromUnit": 1, "toUnit": 100, "ratePerUnit": 6.65 },
+            { "fromUnit": 101, "toUnit": null, "ratePerUnit": 10.45 }
+          ],
+          "consumerSlabs": [
+            { "fromUnit": 1, "toUnit": 100, "ratePerUnit": 6.65 },
+            { "fromUnit": 101, "toUnit": null, "ratePerUnit": 10.45 }
+          ]
+        }
+      ]
+    },
+    "LT-IIIA-1": {
+      "code": "LT-IIIA-1",
+      "name": "Cottage & Micro Industries (LT-IIIA(1))",
+      "tamilName": "குடிசை மற்றும் குறுந்தொழில்கள் (LT-IIIA(1))",
+      "description": "Cottage and micro industries up to 12 kW",
+      "tamilDescription": "12 kW வரை குடிசை மற்றும் குறுந்தொழில் இணைப்புகள்",
+      "billingCycleDays": 60,
+      "rounding": "nearest_rupee",
+      "prorateThresholdsWithDays": true,
+      "fixedChargeBands": [
+        { "minKw": 0, "maxKw": null, "ratePerKwBiMonthly": 154 }
+      ],
+      "otherCharges": [],
+      "notes": [],
+      "schedules": [
+        {
+          "maxUnitsInclusive": null,
+          "label": "Cottage & Micro",
+          "tamilLabel": "குடிசை மற்றும் குறுந்தொழில்",
+          "freeUnits": 0,
+          "approvedSlabs": [
+            { "fromUnit": 1, "toUnit": 500, "ratePerUnit": 4.95 },
+            { "fromUnit": 501, "toUnit": null, "ratePerUnit": 7.15 }
+          ],
+          "consumerSlabs": [
+            { "fromUnit": 1, "toUnit": 500, "ratePerUnit": 4.95 },
+            { "fromUnit": 501, "toUnit": null, "ratePerUnit": 7.15 }
+          ]
+        }
+      ]
+    },
+    "LT-IIIA-2": {
+      "code": "LT-IIIA-2",
+      "name": "Powerloom (LT-IIIA(2))",
+      "tamilName": "விசைத்தறி (LT-IIIA(2))",
+      "description": "Powerloom weavers",
+      "tamilDescription": "விசைத்தறி இணைப்புகள்",
+      "billingCycleDays": 60,
+      "rounding": "nearest_rupee",
+      "prorateThresholdsWithDays": true,
+      "fixedChargeBands": [
+        { "minKw": 0, "maxKw": null, "ratePerKwBiMonthly": 154 }
+      ],
+      "otherCharges": [],
+      "notes": ["First 1000 units subsidized free."],
+      "schedules": [
+        {
+          "maxUnitsInclusive": null,
+          "label": "Powerloom Subsidized",
+          "tamilLabel": "விசைத்தறி மானிய அடுக்கு",
+          "freeUnits": 1000,
+          "approvedSlabs": [
+            { "fromUnit": 1, "toUnit": 1000, "ratePerUnit": 6.00 },
+            { "fromUnit": 1001, "toUnit": null, "ratePerUnit": 7.15 }
+          ],
+          "consumerSlabs": [
+            { "fromUnit": 1, "toUnit": 1000, "ratePerUnit": 0 },
+            { "fromUnit": 1001, "toUnit": null, "ratePerUnit": 7.15 }
+          ]
+        }
+      ]
+    }
+  }
+}
